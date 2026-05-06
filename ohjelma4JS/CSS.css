@@ -1,0 +1,35 @@
+body {
+    background-color: #6a5acd; /* Фиолетовый фон как на скрине */
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+
+.badger-small {
+    width: 250px; 
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.1s;
+    user-select: none;
+}
+
+.badger-small:active {
+    transform: scale(0.95);
+}
+
+.counter {
+    font-size: 24px;
+    margin: 10px 0;
+}
